@@ -129,9 +129,11 @@ initTheme();
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.util.Collection,boolean)" class="member-name-link">HeapTracer</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;?&gt;&nbsp;c,
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.util.Collection,boolean)" class="member-name-link">HeapTracer</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;&nbsp;c,
  boolean&nbsp;traceStatics)</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Creates a heap tracer with the given root instances.</div>
+</div>
 </div>
 </section>
 </li>
@@ -162,11 +164,11 @@ initTheme();
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Trace the heap and return the results</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="HeapTracer.Result.html" title="class in com.ibm.wala.util.heapTrace">HeapTracer.Result</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#traceHeap(java.util.Collection,boolean)" class="member-name-link">traceHeap</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;?&gt;&nbsp;instances,
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static @Nullable <a href="HeapTracer.Result.html" title="class in com.ibm.wala.util.heapTrace">HeapTracer.Result</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#traceHeap(java.util.Collection,boolean)" class="member-name-link">traceHeap</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;&nbsp;instances,
  boolean&nbsp;traceStatics)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Trace the heap and dump the output to the tracefile</div>
+<div class="block">Traces the heap and prints the results to standard error.</div>
 </div>
 </div>
 </div>
@@ -189,8 +191,14 @@ initTheme();
 <section class="detail" id="&lt;init&gt;(java.util.Collection,boolean)">
 <h3>HeapTracer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">HeapTracer</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;?&gt;&nbsp;c,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">HeapTracer</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;&nbsp;c,
  boolean&nbsp;traceStatics)</span></div>
+<div class="block">Creates a heap tracer with the given root instances.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>c</code> - collection of non-null root instances</dd>
+<dd><code>traceStatics</code> - whether to also trace static fields</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -253,14 +261,15 @@ initTheme();
 <section class="detail" id="traceHeap(java.util.Collection,boolean)">
 <h3>traceHeap</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="HeapTracer.Result.html" title="class in com.ibm.wala.util.heapTrace">HeapTracer.Result</a></span>&nbsp;<span class="element-name">traceHeap</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;?&gt;&nbsp;instances,
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">@Nullable <a href="HeapTracer.Result.html" title="class in com.ibm.wala.util.heapTrace">HeapTracer.Result</a></span>&nbsp;<span class="element-name">traceHeap</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;&nbsp;instances,
  boolean&nbsp;traceStatics)</span></div>
-<div class="block">Trace the heap and dump the output to the tracefile</div>
+<div class="block">Traces the heap and prints the results to standard error.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>instances</code> - instances to be considered roots of the heap traversal</dd>
-<dd><code>traceStatics</code> - should all static fields be considered roots?</dd>
+<dd><code>instances</code> - collection of non-null root instances</dd>
+<dd><code>traceStatics</code> - whether to also trace static fields</dd>
+<dt>Returns:</dt>
+<dd>the trace result, or <code>null</code> if tracing fails with an <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link"><code>IllegalArgumentException</code></a>, <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalAccessException.html" title="class in java.lang" class="external-link"><code>IllegalAccessException</code></a>, or <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/ClassNotFoundException.html" title="class in java.lang" class="external-link"><code>ClassNotFoundException</code></a></dd>
 </dl>
 </div>
 </section>
