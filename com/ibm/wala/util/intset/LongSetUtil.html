@@ -175,18 +175,18 @@ initTheme();
  <a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;B,
  @Nullable <a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a>&nbsp;factory)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Compute the asymmetric difference of two sets, a \ b.</div>
+<div class="block">Computes the asymmetric difference of two sets.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static @Nullable <a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a></code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#getDefaultLongSetFactory()" class="member-name-link">getDefaultLongSetFactory</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#make()" class="member-name-link">make</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static @Nullable <a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#makeMutableCopy(com.ibm.wala.util.intset.LongSet)" class="member-name-link">makeMutableCopy</a><wbr>(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;set)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">This method constructs an appropriate mutable copy of set.</div>
+<div class="block">Makes a mutable copy of a sparse long set.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#removeAll(com.ibm.wala.util.intset.MutableLongSet,com.ibm.wala.util.intset.LongSet)" class="member-name-link">removeAll</a><wbr>(<a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a>&nbsp;A,
@@ -258,8 +258,7 @@ initTheme();
 <section class="detail" id="make()">
 <h3>make</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></span>&nbsp;<span class="element-name">make</span>()</div>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></span>&nbsp;<span class="element-name">make</span>()</div>
 </div>
 </section>
 </li>
@@ -267,21 +266,16 @@ initTheme();
 <section class="detail" id="makeMutableCopy(com.ibm.wala.util.intset.LongSet)">
 <h3>makeMutableCopy</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">@Nullable <a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></span>&nbsp;<span class="element-name">makeMutableCopy</span><wbr><span class="parameters">(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;set)</span>
-                                                throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a>,
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="MutableLongSet.html" title="interface in com.ibm.wala.util.intset">MutableLongSet</a></span>&nbsp;<span class="element-name">makeMutableCopy</span><wbr><span class="parameters">(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;set)</span>
+                                      throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a>,
 <a href="../debug/UnimplementedError.html" title="class in com.ibm.wala.util.debug">UnimplementedError</a></span></div>
-<div class="block">This method constructs an appropriate mutable copy of set.</div>
+<div class="block">Makes a mutable copy of a sparse long set.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>a new MutableLongSet object with the same value as set</dd>
+<dd>a new mutable long set containing the same elements as <code>set</code></dd>
 <dt>Throws:</dt>
-<dd><code><a href="../debug/UnimplementedError.html" title="class in com.ibm.wala.util.debug">UnimplementedError</a></code> - if (not ( set instanceof com.ibm.wala.util.intset.SparseLongSet ) )
-    and (not ( set instanceof com.ibm.wala.util.intset.BitVectorLongSet ) ) and (not ( set
-    instanceof com.ibm.wala.util.intset.BimodalMutableLongSet ) ) and (not ( set instanceof
-    com.ibm.wala.util.intset.DebuggingMutableLongSet ) ) and (not ( set instanceof
-    com.ibm.wala.util.intset.SemiSparseMutableLongSet ) ) and (not ( set instanceof
-    com.ibm.wala.util.intset.MutableSharedBitVectorLongSet ) )</dd>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if set == null</dd>
+<dd><code><a href="../debug/UnimplementedError.html" title="class in com.ibm.wala.util.debug">UnimplementedError</a></code> - if <code>set</code> is not a <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset"><code>SparseLongSet</code></a></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if <code>set</code> is null</dd>
 </dl>
 </div>
 </section>
@@ -303,7 +297,13 @@ initTheme();
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a></span>&nbsp;<span class="element-name">diff</span><wbr><span class="parameters">(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;A,
  <a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;B,
  @Nullable <a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a>&nbsp;factory)</span></div>
-<div class="block">Compute the asymmetric difference of two sets, a \ b.</div>
+<div class="block">Computes the asymmetric difference of two sets. Two <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset"><code>SparseLongSet</code></a> operands use the
+specialized difference and permit a <code>null</code> factory.</div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/NullPointerException.html" title="class in java.lang" class="external-link">NullPointerException</a></code> - if the general difference requires a factory and <code>factory</code>
+    is null</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -344,7 +344,7 @@ initTheme();
 <section class="detail" id="getDefaultLongSetFactory()">
 <h3>getDefaultLongSetFactory</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">@Nullable <a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a></span>&nbsp;<span class="element-name">getDefaultLongSetFactory</span>()</div>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="MutableLongSetFactory.html" title="interface in com.ibm.wala.util.intset">MutableLongSetFactory</a></span>&nbsp;<span class="element-name">getDefaultLongSetFactory</span>()</div>
 </div>
 </section>
 </li>
