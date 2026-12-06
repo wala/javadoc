@@ -134,14 +134,14 @@ initTheme();
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/function/Predicate.html" title="interface in java.util.function" class="external-link">Predicate</a>&lt;@Nullable T&gt;&nbsp;P)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">SELECT attribute FROM t where P(column)</div>
+<div class="block">Selects rows by applying a predicate to the value in the specified column.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T&gt;&nbsp;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Map.html" title="interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>, @Nullable T&gt;&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#selectStarWhereEquals(com.ibm.wala.util.tables.Table,java.lang.String,T)" class="member-name-link">selectStarWhereEquals</a><wbr>(<a href="Table.html" title="class in com.ibm.wala.util.tables">Table</a>&lt;T&gt;&nbsp;t,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  T&nbsp;value)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">SELECT * from t where column=value</div>
+<div class="block">Returns rows whose populated filter cell equals the supplied value.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T&gt;&nbsp;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a><wbr>&lt;@Nullable T&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#selectWhereEquals(com.ibm.wala.util.tables.Table,java.lang.String,java.lang.String,T)" class="member-name-link">selectWhereEquals</a><wbr>(<a href="Table.html" title="class in com.ibm.wala.util.tables">Table</a>&lt;T&gt;&nbsp;t,
@@ -149,7 +149,8 @@ initTheme();
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  T&nbsp;value)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">SELECT attribute FROM t where column=value</div>
+<div class="block">Returns distinct attribute values from rows whose populated filter cell equals the supplied
+value.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="StringTable.html" title="class in com.ibm.wala.util.tables">StringTable</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#viewWhereEquals(com.ibm.wala.util.tables.StringTable,java.lang.String,java.lang.String)" class="member-name-link">viewWhereEquals</a><wbr>(<a href="StringTable.html" title="class in com.ibm.wala.util.tables">StringTable</a>&nbsp;t,
@@ -198,16 +199,17 @@ initTheme();
 <section class="detail" id="selectStarWhereEquals(com.ibm.wala.util.tables.Table,java.lang.String,T)">
 <h3 id="selectStarWhereEquals(com.ibm.wala.util.tables.Table,java.lang.String,java.lang.Object)">selectStarWhereEquals</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>
 <span class="return-type"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Map.html" title="interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>, @Nullable T&gt;&gt;</span>&nbsp;<span class="element-name">selectStarWhereEquals</span><wbr><span class="parameters">(<a href="Table.html" title="class in com.ibm.wala.util.tables">Table</a>&lt;T&gt;&nbsp;t,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  T&nbsp;value)</span>
                                                     throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></span></div>
-<div class="block">SELECT * from t where column=value</div>
+<div class="block">Returns rows whose populated filter cell equals the supplied value.
+
+<p>Skips rows with missing filter cells. An unknown column yields no matches.</div>
 <dl class="notes">
 <dt>Throws:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if t == null</dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if the table is null</dd>
 </dl>
 </div>
 </section>
@@ -220,7 +222,8 @@ initTheme();
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;attribute,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  T&nbsp;value)</span></div>
-<div class="block">SELECT attribute FROM t where column=value</div>
+<div class="block">Returns distinct attribute values from rows whose populated filter cell equals the supplied
+value. A missing attribute contributes <code>null</code>.</div>
 </div>
 </section>
 </li>
@@ -232,7 +235,21 @@ initTheme();
 <span class="return-type"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Map.html" title="interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>, @Nullable T&gt;&gt;</span>&nbsp;<span class="element-name">selectStarWhere</span><wbr><span class="parameters">(<a href="Table.html" title="class in com.ibm.wala.util.tables">Table</a>&lt;T&gt;&nbsp;t,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;column,
  <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/function/Predicate.html" title="interface in java.util.function" class="external-link">Predicate</a>&lt;@Nullable T&gt;&nbsp;P)</span></div>
-<div class="block">SELECT attribute FROM t where P(column)</div>
+<div class="block">Selects rows by applying a predicate to the value in the specified column.</div>
+<dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><span id="selectStarWhere(com.ibm.wala.util.tables.Table,java.lang.String,java.util.function.Predicate)-type-param-T"><code>T</code> - the type of a populated table cell</span></dd>
+<dt>Parameters:</dt>
+<dd><code>t</code> - the table whose rows are searched</dd>
+<dd><code>column</code> - the name of the column whose cell value is passed to the predicate</dd>
+<dd><code>P</code> - a test that returns <code>true</code> to include a row. It receives <code>null</code> for a
+    missing cell or an unknown column.</dd>
+<dt>Returns:</dt>
+<dd>one map per matching row, in table order. Each map contains every column name and its
+    cell value, with <code>null</code> for missing cells.</dd>
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if the table is null</dd>
+</dl>
 </div>
 </section>
 </li>

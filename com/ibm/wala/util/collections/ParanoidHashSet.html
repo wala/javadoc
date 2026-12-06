@@ -88,7 +88,7 @@ initTheme();
 <main role="main">
 <!-- ======== START OF CLASS DATA ======== -->
 <div class="header">
-<h1 title="Class ParanoidHashSet" class="title">Class ParanoidHashSet&lt;<span id="type-param-T">T</span>&gt;</h1>
+<h1 title="Class ParanoidHashSet" class="title">Class ParanoidHashSet&lt;<span id="type-param-T">T extends @Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a></span>&gt;</h1>
 </div>
 <div class="inheritance" title="Inheritance Tree"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">java.lang.Object</a>
 <div class="inheritance"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/AbstractCollection.html" title="class in java.util" class="external-link">java.util.AbstractCollection</a>&lt;T&gt;
@@ -108,7 +108,7 @@ initTheme();
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">ParanoidHashSet&lt;T&gt;</span>
+<div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">ParanoidHashSet&lt;T extends @Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/LinkedHashSet.html" title="class in java.util" class="external-link">LinkedHashSet</a>&lt;T&gt;</span></div>
 <div class="block">a debugging aid. This implementation complains if you stick an object in here which appears to
 use System.identityHashCode(), or if it detects more than BAD_HC collisions in the Set (possibly
@@ -155,7 +155,9 @@ indicated a bad hash function)</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#add(T)" class="member-name-link">add</a><wbr>(<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a>&nbsp;arg0)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Adds an element and checks hash codes for non-null elements.</div>
+</div>
 </div>
 </div>
 </div>
@@ -236,15 +238,16 @@ indicated a bad hash function)</div>
 <h3 id="add(java.lang.Object)">add</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">add</span><wbr><span class="parameters">(<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a>&nbsp;arg0)</span></div>
+<div class="block">Adds an element and checks hash codes for non-null elements.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html#add(E)" class="external-link">add</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a>&gt;</code></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html#add(E)" class="external-link">add</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html" title="interface in java.util" class="external-link">Collection</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a> extends @Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;</code></dd>
 <dt>Specified by:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Set.html#add(E)" class="external-link">add</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Set.html" title="interface in java.util" class="external-link">Set</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a>&gt;</code></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Set.html#add(E)" class="external-link">add</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Set.html" title="interface in java.util" class="external-link">Set</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a> extends @Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;</code></dd>
 <dt>Overrides:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/HashSet.html#add(E)" class="external-link">add</a></code>&nbsp;in class&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/HashSet.html" title="class in java.util" class="external-link">HashSet</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a>&gt;</code></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/HashSet.html#add(E)" class="external-link">add</a></code>&nbsp;in class&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/HashSet.html" title="class in java.util" class="external-link">HashSet</a>&lt;<a href="#type-param-T" title="type parameter in ParanoidHashSet">T</a> extends @Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>&gt;</code></dd>
 <dt>Throws:</dt>
-<dd><code><a href="../debug/UnimplementedError.html" title="class in com.ibm.wala.util.debug">UnimplementedError</a></code> - if there's a bad hash code problem</dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/AssertionError.html" title="class in java.lang" class="external-link">AssertionError</a></code> - if assertions are enabled and the element inherits <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html#hashCode()" class="external-link"><code>Object.hashCode()</code></a> or its insertion exceeds the tracked collision limit</dd>
 </dl>
 </div>
 </section>
