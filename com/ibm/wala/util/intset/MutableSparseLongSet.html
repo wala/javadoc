@@ -139,10 +139,10 @@ canonical, except for EMPTY.
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Field</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color"><code>protected long[]</code></div>
+<div class="col-first even-row-color"><code>protected long @Nullable []</code></div>
 <div class="col-second even-row-color"><code><a href="SparseLongSet.html#elements" class="member-name-link">elements</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The backing store of int arrays</div>
+<div class="block">The backing array.</div>
 </div>
 <div class="col-first odd-row-color"><code>protected int</code></div>
 <div class="col-second odd-row-color"><code><a href="SparseLongSet.html#size" class="member-name-link">size</a></code></div>
@@ -229,7 +229,7 @@ canonical, except for EMPTY.
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><code>static <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a></code></div>
-<div class="col-second even-row-color"><code><a href="SparseLongSet.html#add(com.ibm.wala.util.intset.SparseLongSet,int)" class="member-name-link">add</a><wbr>(<a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
+<div class="col-second even-row-color"><code><a href="SparseLongSet.html#add(com.ibm.wala.util.intset.SparseLongSet,int)" class="member-name-link">add</a><wbr>(@Nullable <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
  int&nbsp;j)</code></div>
 <div class="col-last even-row-color">&nbsp;</div>
 <div class="col-first odd-row-color"><code>final boolean</code></div>
@@ -369,8 +369,7 @@ canonical, except for EMPTY.
 <section class="detail" id="remove(long)">
 <h3>remove</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">remove</span><wbr><span class="parameters">(long&nbsp;value)</span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">remove</span><wbr><span class="parameters">(long&nbsp;value)</span></div>
 <div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="MutableLongSet.html#remove(long)">MutableLongSet</a></code></span></div>
 <div class="block">Remove an integer from this set.</div>
 <dl class="notes">
@@ -400,8 +399,7 @@ canonical, except for EMPTY.
 <section class="detail" id="copySet(com.ibm.wala.util.intset.LongSet)">
 <h3>copySet</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">copySet</span><wbr><span class="parameters">(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;that)</span>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">copySet</span><wbr><span class="parameters">(<a href="LongSet.html" title="interface in com.ibm.wala.util.intset">LongSet</a>&nbsp;that)</span>
              throws <span class="exceptions"><a href="../debug/UnimplementedError.html" title="class in com.ibm.wala.util.debug">UnimplementedError</a></span></div>
 <div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="MutableLongSet.html#copySet(com.ibm.wala.util.intset.LongSet)">MutableLongSet</a></code></span></div>
 <div class="block">Set the value of this to be the same as the value of set</div>
@@ -432,8 +430,7 @@ canonical, except for EMPTY.
 <section class="detail" id="intersectWith(com.ibm.wala.util.intset.SparseLongSet)">
 <h3>intersectWith</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">intersectWith</span><wbr><span class="parameters">(<a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;that)</span></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">intersectWith</span><wbr><span class="parameters">(<a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;that)</span></div>
 </div>
 </section>
 </li>

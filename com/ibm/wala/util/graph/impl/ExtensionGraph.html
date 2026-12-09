@@ -113,12 +113,16 @@ initTheme();
 <main role="main">
 <!-- ======== START OF CLASS DATA ======== -->
 <div class="header">
-<h1 title="Class ExtensionGraph" class="title">Class ExtensionGraph&lt;<span id="type-param-T">T</span>&gt;</h1>
+<h1 title="Class ExtensionGraph" class="title">Class ExtensionGraph&lt;T&gt;</h1>
 </div>
 <div class="inheritance" title="Inheritance Tree"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">java.lang.Object</a>
 <div class="inheritance">com.ibm.wala.util.graph.impl.ExtensionGraph&lt;T&gt;</div>
 </div>
 <section class="class-description" id="class-description">
+<dl class="notes">
+<dt>Type Parameters:</dt>
+<dd><span id="type-param-T"><code>T</code> - the node type of both graphs</span></dd>
+</dl>
 <dl class="notes">
 <dt>All Implemented Interfaces:</dt>
 <dd><code><a href="../EdgeManager.html" title="interface in com.ibm.wala.util.graph">EdgeManager</a>&lt;T&gt;, <a href="../Graph.html" title="interface in com.ibm.wala.util.graph">Graph</a>&lt;T&gt;, <a href="../NodeManager.html" title="interface in com.ibm.wala.util.graph">NodeManager</a>&lt;T&gt;, <a href="../NumberedEdgeManager.html" title="interface in com.ibm.wala.util.graph">NumberedEdgeManager</a>&lt;T&gt;, <a href="../NumberedGraph.html" title="interface in com.ibm.wala.util.graph">NumberedGraph</a>&lt;T&gt;, <a href="../NumberedNodeManager.html" title="interface in com.ibm.wala.util.graph">NumberedNodeManager</a>&lt;T&gt;, <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Iterable.html" title="interface in java.lang" class="external-link">Iterable</a>&lt;T&gt;</code></dd>
@@ -128,6 +132,13 @@ initTheme();
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">ExtensionGraph&lt;T&gt;</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html" title="class in java.lang" class="external-link">Object</a>
 implements <a href="../NumberedGraph.html" title="interface in com.ibm.wala.util.graph">NumberedGraph</a>&lt;T&gt;</span></div>
+<div class="block">Combines an existing <a href="../NumberedGraph.html" title="interface in com.ibm.wala.util.graph"><code>NumberedGraph</code></a> with additional nodes and edges.
+
+<p>The extension stores its additions separately. An added edge can connect original nodes, added
+nodes, or one of each.
+
+<p>The extension preserves the original node numbers and assigns numbers above the original
+graph's maximum to added nodes. Treat the original graph as read-only while using the extension.</div>
 </div>
 </section>
 <section class="summary">

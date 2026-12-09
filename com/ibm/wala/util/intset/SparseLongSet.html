@@ -150,10 +150,10 @@ implements <a href="LongSet.html" title="interface in com.ibm.wala.util.intset">
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Field</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color"><code>protected long[]</code></div>
+<div class="col-first even-row-color"><code>protected long @Nullable []</code></div>
 <div class="col-second even-row-color"><code><a href="#elements" class="member-name-link">elements</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The backing store of int arrays</div>
+<div class="block">The backing array.</div>
 </div>
 <div class="col-first odd-row-color"><code>protected int</code></div>
 <div class="col-second odd-row-color"><code><a href="#size" class="member-name-link">size</a></code></div>
@@ -211,7 +211,7 @@ implements <a href="LongSet.html" title="interface in com.ibm.wala.util.intset">
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#add(com.ibm.wala.util.intset.SparseLongSet,int)" class="member-name-link">add</a><wbr>(<a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#add(com.ibm.wala.util.intset.SparseLongSet,int)" class="member-name-link">add</a><wbr>(@Nullable <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
  int&nbsp;j)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
@@ -307,8 +307,8 @@ implements <a href="LongSet.html" title="interface in com.ibm.wala.util.intset">
 <section class="detail" id="elements">
 <h3>elements</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type">long[]</span>&nbsp;<span class="element-name">elements</span></div>
-<div class="block">The backing store of int arrays</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type">long @Nullable []</span>&nbsp;<span class="element-name">elements</span></div>
+<div class="block">The backing array. A null array implies an empty set. An empty set can retain its array.</div>
 </div>
 </section>
 </li>
@@ -352,8 +352,7 @@ elsewhere.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>SparseLongSet</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="annotations">@NullUnmarked
-</span><span class="modifiers">public</span>&nbsp;<span class="element-name">SparseLongSet</span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SparseLongSet</span>()</div>
 <div class="block">Subclasses should use this with extreme care.</div>
 </div>
 </section>
@@ -578,7 +577,7 @@ elsewhere.</div>
 <dt>See Also:</dt>
 <dd>
 <ul class="tag-list">
-<li><a href="IntSet.html#intIterator()"><code>IntSet.intIterator()</code></a></li>
+<li><a href="LongSet.html#longIterator()"><code>LongSet.longIterator()</code></a></li>
 </ul>
 </dd>
 </dl>
@@ -635,11 +634,13 @@ elsewhere.</div>
 <section class="detail" id="add(com.ibm.wala.util.intset.SparseLongSet,int)">
 <h3>add</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a></span>&nbsp;<span class="element-name">add</span><wbr><span class="parameters">(<a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a></span>&nbsp;<span class="element-name">add</span><wbr><span class="parameters">(@Nullable <a href="SparseLongSet.html" title="class in com.ibm.wala.util.intset">SparseLongSet</a>&nbsp;s,
  int&nbsp;j)</span></div>
 <dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>s</code> - the source set, or <code>null</code> to start with an empty set</dd>
 <dt>Returns:</dt>
-<dd>a new sparse int set which adds j to s</dd>
+<dd>a new set containing the input elements and <code>j</code></dd>
 </dl>
 </div>
 </section>
