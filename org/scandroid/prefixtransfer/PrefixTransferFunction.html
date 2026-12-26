@@ -197,7 +197,7 @@ evaluated again.</div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#evaluate(org.scandroid.prefixtransfer.PrefixVariable,org.scandroid.prefixtransfer.PrefixVariable)" class="member-name-link">evaluate</a><wbr>(<a href="PrefixVariable.html" title="class in org.scandroid.prefixtransfer">PrefixVariable</a>&nbsp;lhs,
  <a href="PrefixVariable.html" title="class in org.scandroid.prefixtransfer">PrefixVariable</a>&nbsp;rhs)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hashCode()" class="member-name-link">hashCode</a>()</code></div>
@@ -269,10 +269,13 @@ evaluated again.</div>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">byte</span>&nbsp;<span class="element-name">evaluate</span><wbr><span class="parameters">(<a href="PrefixVariable.html" title="class in org.scandroid.prefixtransfer">PrefixVariable</a>&nbsp;lhs,
  <a href="PrefixVariable.html" title="class in org.scandroid.prefixtransfer">PrefixVariable</a>&nbsp;rhs)</span></div>
 <div class="block"><span class="description-from-type-label">Description copied from class:&nbsp;<code><a href="../../../com/ibm/wala/fixpoint/UnaryOperator.html#evaluate(T,T)">UnaryOperator</a></code></span></div>
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="../../../com/ibm/wala/fixpoint/UnaryOperator.html#evaluate(T,T)">evaluate</a></code>&nbsp;in class&nbsp;<code><a href="../../../com/ibm/wala/fixpoint/UnaryOperator.html" title="class in com.ibm.wala.fixpoint">UnaryOperator</a>&lt;<a href="PrefixVariable.html" title="class in org.scandroid.prefixtransfer">PrefixVariable</a>&gt;</code></dd>
+<dt>Parameters:</dt>
+<dd><code>lhs</code> - the destination variable. Pass <code>null</code> only for side-effect operators that
+    support an absent destination.</dd>
 <dt>Returns:</dt>
 <dd>a constant defined by <a href="../../../com/ibm/wala/fixpoint/FixedPointConstants.html" title="interface in com.ibm.wala.fixpoint"><code>FixedPointConstants</code></a> that reflects whether the lhs value
     changed</dd>

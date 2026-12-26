@@ -197,7 +197,7 @@ evaluated again.</div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#evaluate(T,T)" class="member-name-link">evaluate</a><wbr>(@Nullable <a href="#type-param-T" title="type parameter in UnaryOperator">T</a>&nbsp;lhs,
  <a href="#type-param-T" title="type parameter in UnaryOperator">T</a>&nbsp;rhs)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>byte</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#evaluate(T,T%5B%5D)" class="member-name-link">evaluate</a><wbr>(<a href="#type-param-T" title="type parameter in UnaryOperator">T</a>&nbsp;lhs,
@@ -271,8 +271,11 @@ evaluated again.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public abstract</span>&nbsp;<span class="return-type">byte</span>&nbsp;<span class="element-name">evaluate</span><wbr><span class="parameters">(@Nullable <a href="#type-param-T" title="type parameter in UnaryOperator">T</a>&nbsp;lhs,
  <a href="#type-param-T" title="type parameter in UnaryOperator">T</a>&nbsp;rhs)</span></div>
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 <dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>lhs</code> - the destination variable. Pass <code>null</code> only for side-effect operators that
+    support an absent destination.</dd>
 <dt>Returns:</dt>
 <dd>a constant defined by <a href="FixedPointConstants.html" title="interface in com.ibm.wala.fixpoint"><code>FixedPointConstants</code></a> that reflects whether the lhs value
     changed</dd>

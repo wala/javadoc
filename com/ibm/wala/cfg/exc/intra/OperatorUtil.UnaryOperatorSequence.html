@@ -210,7 +210,7 @@ evaluated again.</div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#evaluate(T,T)" class="member-name-link">evaluate</a><wbr>(<a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a>&nbsp;lhs,
  <a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a>&nbsp;rhs)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hashCode()" class="member-name-link">hashCode</a>()</code></div>
@@ -327,10 +327,13 @@ evaluated again.</div>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">byte</span>&nbsp;<span class="element-name">evaluate</span><wbr><span class="parameters">(<a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a>&nbsp;lhs,
  <a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a>&nbsp;rhs)</span></div>
 <div class="block"><span class="description-from-type-label">Description copied from class:&nbsp;<code><a href="../../../fixpoint/UnaryOperator.html#evaluate(T,T)">UnaryOperator</a></code></span></div>
-<div class="block">Evaluate this equation, setting a new value for the left-hand side.</div>
+<div class="block">Evaluates this equation.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="../../../fixpoint/UnaryOperator.html#evaluate(T,T)">evaluate</a></code>&nbsp;in class&nbsp;<code><a href="../../../fixpoint/UnaryOperator.html" title="class in com.ibm.wala.fixpoint">UnaryOperator</a>&lt;<a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a> extends <a href="../../../fixpoint/IVariable.html" title="interface in com.ibm.wala.fixpoint">IVariable</a>&lt;<a href="#type-param-T" title="type parameter in OperatorUtil.UnaryOperatorSequence">T</a>&gt;&gt;</code></dd>
+<dt>Parameters:</dt>
+<dd><code>lhs</code> - the destination variable. Pass <code>null</code> only for side-effect operators that
+    support an absent destination.</dd>
 <dt>Returns:</dt>
 <dd>a constant defined by <a href="../../../fixpoint/FixedPointConstants.html" title="interface in com.ibm.wala.fixpoint"><code>FixedPointConstants</code></a> that reflects whether the lhs value
     changed</dd>

@@ -322,6 +322,9 @@ evaluated again.</div>
 <dl class="notes">
 <dt>Overrides:</dt>
 <dd><code><a href="PropagationCallGraphBuilder.FilterOperator.html#evaluate(com.ibm.wala.ipa.callgraph.propagation.PointsToSetVariable,com.ibm.wala.ipa.callgraph.propagation.PointsToSetVariable)">evaluate</a></code>&nbsp;in class&nbsp;<code><a href="PropagationCallGraphBuilder.FilterOperator.html" title="class in com.ibm.wala.ipa.callgraph.propagation">PropagationCallGraphBuilder.FilterOperator</a></code></dd>
+<dt>Parameters:</dt>
+<dd><code>lhs</code> - the destination variable. Pass <code>null</code> only for side-effect operators that
+    support an absent destination.</dd>
 <dt>Returns:</dt>
 <dd>a constant defined by <a href="../../../fixpoint/FixedPointConstants.html" title="interface in com.ibm.wala.fixpoint"><code>FixedPointConstants</code></a> that reflects whether the lhs value
     changed</dd>
