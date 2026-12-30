@@ -201,7 +201,7 @@ initTheme();
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#launch()" class="member-name-link">launch</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Launch the process and wait until it is finished.</div>
+<div class="block">Launches the configured command and waits for the process to exit.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCmd(java.lang.String)" class="member-name-link">setCmd</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;newCmd)</code></div>
@@ -270,9 +270,9 @@ initTheme();
 <div class="col-second odd-row-color"><code><a href="Launcher.html#setWorkingDir(java.io.File)" class="member-name-link">setWorkingDir</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/io/File.html" title="class in java.io" class="external-link">File</a>&nbsp;newWorkingDir)</code></div>
 <div class="col-last odd-row-color">&nbsp;</div>
 <div class="col-first even-row-color"><code>protected <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Process.html" title="class in java.lang" class="external-link">Process</a></code></div>
-<div class="col-second even-row-color"><code><a href="Launcher.html#spawnProcess(java.lang.String)" class="member-name-link">spawnProcess</a><wbr>(@Nullable <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;cmd)</code></div>
+<div class="col-second even-row-color"><code><a href="Launcher.html#spawnProcess(java.lang.String)" class="member-name-link">spawnProcess</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>&nbsp;cmd)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Spawn a process to execute the given command</div>
+<div class="block">Spawns a process to execute the given command.</div>
 </div>
 <div class="col-first odd-row-color"><code>protected <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Process.html" title="class in java.lang" class="external-link">Process</a></code></div>
 <div class="col-second odd-row-color"><code><a href="Launcher.html#spawnProcess(java.lang.String%5B%5D)" class="member-name-link">spawnProcess</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/String.html" title="class in java.lang" class="external-link">String</a>[]&nbsp;cmd)</code></div>
@@ -364,10 +364,12 @@ initTheme();
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">launch</span>()
            throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a>,
 <a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/io/IOException.html" title="class in java.io" class="external-link">IOException</a></span></div>
-<div class="block">Launch the process and wait until it is finished. Returns the exit value of the process.</div>
+<div class="block">Launches the configured command and waits for the process to exit.</div>
 <dl class="notes">
+<dt>Returns:</dt>
+<dd>the process exit value</dd>
 <dt>Throws:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code></dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class in java.lang" class="external-link">IllegalArgumentException</a></code> - if the command is unset or empty</dd>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/io/IOException.html" title="class in java.io" class="external-link">IOException</a></code></dd>
 </dl>
 </div>
